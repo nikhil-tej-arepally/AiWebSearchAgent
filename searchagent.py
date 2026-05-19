@@ -5,7 +5,7 @@ from langchain_ollama import ChatOllama
 from langchain.agents import create_agent
 
 
-API_KEY="093fc1990d8a61a0448d14d7c95297a5f8cd4ebd4fe498cf9e18402c14520780"
+API_KEY="***************************************************************"
 
 @tool
 def search_web(query: str) -> str:
